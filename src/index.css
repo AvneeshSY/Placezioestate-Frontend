@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+
+
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+html, body {
+  overflow-x: hidden; /* Prevent horizontal scroll */
+}
+/* Add this CSS to your styles or in a separate CSS file */
+.navbar-dropdown {
+  transition: max-height 0.3s ease, opacity 0.3s ease;
+  overflow: hidden;
+  max-height: 0; /* initially hidden */
+  opacity: 0; /* initially transparent */
+}
+
+.navbar-dropdown.open {
+  max-height: 200px; /* Adjust based on content */
+  opacity: 1; /* fully visible */
+}

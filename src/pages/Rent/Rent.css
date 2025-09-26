@@ -1,0 +1,142 @@
+    @media (max-width: 480px) {
+        .main-dev {
+
+            margin: 10px !important;
+            padding-left: 5px !important;
+            padding-right: 5px !important;
+
+
+
+
+        }
+
+        .rent-section {
+            width: 90%;
+            display: flex;
+            flex-direction: column;
+
+
+        }
+
+        .img {
+            width: 100%;
+            margin: 0;
+
+            padding: 0;
+            margin-top: 50%;
+        }
+
+        .facility {
+            width: 99%;
+        }
+
+        .contactBtn {
+
+
+            display: flex;
+
+        }
+
+        .show_btn {
+            margin-left: 10% !important;
+            margin-right: -50px !important;
+        }
+    }
+
+    .contactBtn {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        margin-top: 4%;
+    }
+
+    @media (min-width: 481px) and (max-width: 786px) {
+        .main-dev {
+            margin: 0 !important;
+            padding-left: 0 !important;
+            padding-right: 0 !important;
+
+
+        }
+    }
+
+
+    .list-main {
+        margin: 5%;
+        width: 65%;
+        height: 250px;
+    }
+
+    .list-dev {
+        margin-top: 10vh;
+        height: 75vh;
+
+    }
+
+
+
+
+    @media (min-width:676px) and (max-width:1000px) {
+        .list-dev {
+            display: none;
+        }
+
+
+        .rent-section {
+            width: 90%;
+
+        }
+
+
+    }
+
+    @media(max-width:675px) {
+
+        .list-dev {
+            display: none;
+        }
+
+        .rent-section {
+            width: 90%;
+            display: flex;
+            flex-direction: column;
+        }
+
+
+    }
+
+    .rent-section {
+        display: flex;
+        width: 90%;
+        margin-left: 2%;
+        justify-content: space-around;
+    }
+
+
+    .rent_page_dev {
+        display: flex;
+    }
+
+    .subdev_rent_page {
+        margin-left: 5%;
+
+    }
+
+
+
+/* For larger screens (desktop) */
+.sticky-sidebar {
+    position: sticky;
+    top: 24px; /* Adjust this to the space you want above the element */
+    z-index: 10; /* Ensure the sidebar stays on top */
+}
+
+/* For screens smaller than 768px, make the sidebar static */
+@media screen and (max-width: 768px) {
+    .sticky-sidebar {
+        position: static; /* Change to static for mobile view */
+    }
+}
+
+
+    /*  csss for Rent_property Page */

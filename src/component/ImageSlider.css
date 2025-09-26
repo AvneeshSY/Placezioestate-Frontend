@@ -1,0 +1,55 @@
+@media (min-width:568px) and (max-width:800px){
+    .ContainerDiv{
+        margin-top: 5%;
+        
+    }
+    .bannerr{
+        height: 400px;
+      }
+    .text-container{
+        margin-top: 20%;
+        font-size: large;
+    }
+}
+@media (min-width:400px) and (max-width:567px) {
+    .ContainerDiv{
+        margin-top: 5%;
+        
+    }
+    /* .style{
+        display: none;
+    } */
+    
+    .text-containerh1{
+        margin-top: 5%;
+        font-size: 30px;
+    }
+    .text-containerh2{
+        
+        font-size: 20px;
+    }
+}
+@media (max-width:400px){
+    .ContainerDiv{
+        margin-top: 5%;
+        
+    }
+    .style{
+        display: none;
+    }
+    .text-containerh1{
+        /* margin-top: 10%; */
+        font-size: 23px;
+    }
+    .text-containerh2{
+        
+        font-size: 15px;
+    }
+
+}
+@media (max-width:610px){
+  .bannerr{
+    height: 400px;
+  }
+}
+
